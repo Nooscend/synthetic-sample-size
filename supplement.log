@@ -1,0 +1,12 @@
+Seed 2026122502; 200000 paired trials per scenario; known-SD analytical assertions passed.
+                          method  extra_rows  theta  rejection  coverage  exact_rejection  rejection_mcse
+                Resampled, naive         200    0.0   0.077470  0.844685         0.077811        0.000598
+                Resampled, naive         200    0.5   0.552145  0.844685         0.552140        0.001112
+       Resampled, conditional SE         200    0.0   0.025210  0.950220         0.025000        0.000351
+       Resampled, conditional SE         200    0.5   0.340965  0.950220         0.341316        0.001060
+   Estimated SD, concurrent only           0    0.0   0.025030  0.950535              NaN        0.000349
+   Estimated SD, concurrent only           0    0.5   0.337455  0.950535              NaN        0.001057
+Estimated SD, exact copies naive         200    0.0   0.083945  0.832345              NaN        0.000620
+Estimated SD, exact copies naive         200    0.5   0.567395  0.832345              NaN        0.001108
+   Estimated SD, resampled naive        1000    0.0   0.094585  0.811015              NaN        0.000654
+   Estimated SD, resampled naive        1000    0.5   0.590085  0.811015              NaN        0.001100

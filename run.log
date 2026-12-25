@@ -1,0 +1,27 @@
+Python 3.12.16 numpy 2.3.5 scipy 1.17.0
+Seed 20261225; 200,000 paired simulated trials per scenario; all analytical agreement checks passed.
+                      method  extra_rows  external_shift  theta      bias  empirical_sd  mean_se  rejection  coverage  exact_rejection
+             Concurrent only           0            0.00    0.0 -0.001013      0.315856 0.316228   0.024650  0.950500         0.025000
+             Concurrent only           0            0.00    0.5 -0.001013      0.315856 0.316228   0.350840  0.950500         0.352409
+         Exact copies, naive         200            0.00    0.0 -0.001013      0.315856 0.233550   0.073440  0.852625         0.073874
+         Exact copies, naive         200            0.00    0.5 -0.001013      0.315856 0.233550   0.551840  0.852625         0.553144
+       Exact copies, correct         200            0.00    0.0 -0.001013      0.315856 0.316228   0.024650  0.950500         0.025000
+       Exact copies, correct         200            0.00    0.5 -0.001013      0.315856 0.316228   0.350840  0.950500         0.352409
+            Resampled, naive         100            0.00    0.0 -0.001016      0.326339 0.241523   0.073205  0.853130         0.073531
+            Resampled, naive         100            0.00    0.5 -0.001016      0.326339 0.241523   0.530990  0.853130         0.532501
+   Resampled, conditional SE         100            0.00    0.0 -0.001016      0.326339 0.326468   0.024600  0.950510         0.025000
+   Resampled, conditional SE         100            0.00    0.5 -0.001016      0.326339 0.326468   0.333395  0.950510         0.334246
+            Resampled, naive        1000            0.00    0.0 -0.000961      0.317250 0.225788   0.081395  0.835890         0.081798
+            Resampled, naive        1000            0.00    0.5 -0.000961      0.317250 0.225788   0.570335  0.835890         0.571773
+   Resampled, conditional SE        1000            0.00    0.0 -0.000961      0.317250 0.317668   0.024630  0.950680         0.025000
+   Resampled, conditional SE        1000            0.00    0.5 -0.000961      0.317250 0.317668   0.348015  0.950680         0.349751
+Independent external, pooled         100           -0.50    0.0  0.415423      0.241497 0.241523   0.405800  0.594095         0.407182
+Independent external, pooled         100           -0.50    0.5  0.415423      0.241497 0.241523   0.966540  0.594095         0.966777
+Independent external, pooled         100           -0.25    0.0  0.207089      0.241497 0.241523   0.135875  0.861810         0.136237
+Independent external, pooled         100           -0.25    0.5  0.207089      0.241497 0.241523   0.832505  0.861810         0.834677
+Independent external, pooled         100            0.00    0.0 -0.001244      0.241497 0.241523   0.024325  0.950270         0.025000
+Independent external, pooled         100            0.00    0.5 -0.001244      0.241497 0.241523   0.541765  0.950270         0.543888
+Independent external, pooled         100            0.25    0.0 -0.209577      0.241497 0.241523   0.002195  0.860135         0.002382
+Independent external, pooled         100            0.25    0.5 -0.209577      0.241497 0.241523   0.224800  0.860135         0.225921
+Independent external, pooled         100            0.50    0.0 -0.417911      0.241497 0.241523   0.000120  0.590805         0.000114
+Independent external, pooled         100            0.50    0.5 -0.417911      0.241497 0.241523   0.052330  0.590805         0.053163
